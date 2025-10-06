@@ -1,0 +1,117 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 800px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+.task-input {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+.task-input input, .task-input select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.task-input input {
+  flex: 1;
+}
+.task-input button {
+  padding: 8px 12px;
+  border: none;
+  background: #007BFF;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.task-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 45px;
+}
+.task-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.task-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.priority-tag {
+  font-size: 12px;
+  font-weight: bold;
+}
+.priority-High { color: red; }
+.priority-Medium { color: orange; }
+.priority-Low { color: green; }
+.subtasks {
+  background: #f9f9f9;
+  border-radius: 5px;
+  padding: 5px;
+}
+.subtask-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.progress-inner {
+  background: #ddd;
+  height: 8px;
+  border-radius: 4px;
+  margin: 5px 0;
+  overflow: hidden;
+}
+.progress-fill {
+  background: #28a745;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+.progress-container {
+  background: #ddd;
+  border-radius: 10px;
+  height: 15px;
+  margin-top: 15px;
+  overflow: hidden;
+}
+.progress-bar {
+  background: #28a745;
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+#progressText {
+  text-align: center;
+  margin-top: 5px;
+  font-weight: bold;
+}
